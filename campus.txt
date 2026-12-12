@@ -1,0 +1,57 @@
+22
+Main_Gate 50 592
+Bus_Stand 530 88
+Academic_B 463 207
+Academic_A 463 310
+Masque 583 300
+Cafeteria 761 331
+Football_Field 245 260
+Building_E 682 120
+Building_F 749 119
+Building_G 688 186
+Building_H 755 186
+Building_J 689 264
+Building_K 757 264
+Building_L 689 329
+Jn1 524 143
+Jn2 524 375
+Jn3 639 375
+Jn4 639 160
+Jn5 793 375
+Jn6 793 68
+Jn7 639 68
+Jn8 60 375
+33
+Main_Gate Jn8 75 2 0
+Jn8 Jn2 160 3 0
+Jn2 Jn3 40 4 0
+Jn3 Jn5 55 3 0
+Jn2 Jn1 80 4 0
+Jn1 Jn4 40 3 0
+Jn4 Jn3 75 3 0
+Jn4 Jn7 30 2 0
+Jn7 Jn6 55 2 0
+Jn6 Jn5 105 2 0
+Jn1 Bus_Stand 20 2 0
+Bus_Stand Jn7 40 2 0
+Jn1 Academic_B 30 3 0
+Academic_B Academic_A 35 4 1
+Academic_A Jn2 30 3 0
+Football_Field Jn8 75 1 0
+Masque Jn2 35 4 1
+Masque Jn3 30 3 1
+Building_E Jn7 25 2 0
+Building_E Building_F 25 3 0
+Building_E Building_G 25 3 1
+Building_F Building_H 25 3 1
+Building_F Jn6 25 2 0
+Building_G Building_H 25 4 1
+Building_G Jn4 20 2 0
+Building_G Building_J 25 3 0
+Building_H Building_K 25 3 0
+Building_J Building_K 25 4 1
+Building_J Building_L 25 3 0
+Building_K Cafeteria 25 4 1
+Building_L Cafeteria 25 5 1
+Building_L Jn3 25 2 0
+Cafeteria Jn5 20 3 0
