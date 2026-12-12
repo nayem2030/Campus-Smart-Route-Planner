@@ -28,11 +28,6 @@ Every road gets a cost. Distance, crowd and roof status are normalised to 0..1 a
 | Smart | 0.60 | 0.25 | 0.15 | Short and not crowded |
 | Rain | 0.25 | 0.15 | 0.60 | Avoids roads without a roof |
 
-## Screenshots
-
-| Shortest | Smart | Rain |
-|---|---|---|
-| ![Shortest](docs/shortest.png](https://res.cloudinary.com/kaxoehwa/image/upload/f_auto,q_auto/6)) | ![Smart](docs/smart.png](https://res.cloudinary.com/kaxoehwa/image/upload/f_auto,q_auto/7)) | ![Rain](docs/rain.png](https://res.cloudinary.com/kaxoehwa/image/upload/f_auto,q_auto/8)) |
 
 ## How to build and run (Windows)
 
