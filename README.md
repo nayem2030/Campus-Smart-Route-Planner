@@ -32,7 +32,7 @@ Every road gets a cost. Distance, crowd and roof status are normalised to 0..1 a
 
 | Shortest | Smart | Rain |
 |---|---|---|
-| ![Shortest](docs/shortest.png) | ![Smart](docs/smart.png) | ![Rain](docs/rain.png) |
+| ![Shortest]([docs/shortest.png](https://res.cloudinary.com/kaxoehwa/image/upload/f_auto,q_auto/6)) | ![Smart]([docs/smart.png](https://res.cloudinary.com/kaxoehwa/image/upload/f_auto,q_auto/7)) | ![Rain]([docs/rain.png](https://res.cloudinary.com/kaxoehwa/image/upload/f_auto,q_auto/8)) |
 
 ## How to build and run (Windows)
 
